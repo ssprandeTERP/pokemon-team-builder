@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+body {
+    background-color: #ffcb05;
+    color: #2a75bb;
+    font-size: 18px;
+    font-family: 'Press Start 2P', cursive;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    margin-bottom: 30px;
+}
+
+input,
+textarea,
+button {
+    padding: 10px;
+    margin: 10px;
+    font-size: 14px;
+}
+
+button {
+    background-color: #2a75bb;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1b4f8c;
+}
+
+.team-card {
+    background-color: white;
+    border: 3px solid #2a75bb;
+    margin: 20px auto;
+    padding: 20px;
+    width: 60%;
+}
+
+a {
+    color: #d62828;
+}

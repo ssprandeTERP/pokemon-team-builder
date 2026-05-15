@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saved Teams</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+
+    <h1>Saved Pokemon Teams</h1>
+
+    <% if (teams.length === 0) { %>
+
+        <p>No saved teams yet.</p>
+
+    <% } else { %>
+
+        <% teams.forEach(function(team) { %>
+
+            <div class="team-card">
+
+                <h2><%= team.teamName %></h2>
+
+                <p>
+                    <strong>Pokemon:</strong>
+                    <%= team.pokemon.join(', ') %>
+                </p>
+
+                <p>
+                    <strong>Notes:</strong>
+                    <%= team.notes %>
+                </p>
+
+            </div>
+
+        <% }); %>
+
+    <% } %>
+
+    <br>
+
+    <a href="/">Back Home</a>
+
+</body>
+</html>

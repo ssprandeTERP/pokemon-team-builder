@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokemon Search</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+
+    <h1><%= pokemon.name %></h1>
+
+    <img src="<%= pokemon.image %>" alt="Pokemon Image">
+
+    <p>Types: <%= pokemon.types.join(', ') %></p>
+
+    <p>Abilities: <%= pokemon.abilities.join(', ') %></p>
+
+    <p>HP: <%= pokemon.hp %></p>
+    <p>Attack: <%= pokemon.attack %></p>
+    <p>Defense: <%= pokemon.defense %></p>
+
+    <form action="/add" method="POST">
+        <input type="hidden" name="name" value="<%= pokemon.name %>">
+        <button type="submit">Add to Team</button>
+    </form>
+
+    <br>
+
+    <a href="/">Back Home</a>
+
+</body>
+</html>
